@@ -1,0 +1,38 @@
+# Local credentials (keep the blank configuration template)
+.env*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*service-account*.json
+credentials.json
+
+# Local tooling, preserved Sites history, and one-off setup records
+/.local/
+/.agents/
+/.codex/
+.sites-runtime/
+.wrangler/
+.vinext/
+
+# Dependencies and generated builds
+node_modules/
+dist/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Generated QA output and publication archives
+outputs/
+coverage/
+test-results/
+playwright-report/
+*.tar.gz
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
